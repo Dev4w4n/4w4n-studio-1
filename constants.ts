@@ -16,8 +16,8 @@ export const PORTFOLIO_DATA = {
 export const PROJECTS: Project[] = [
   {
     id: '1',
-    title: "E-Masjid My",
-    description: "E-Masjid.My is a digital platform that connects mosque communities with halal businesses and services across Malaysia.",
+    title: "Open E Masjid",
+    description: "Open E Masjid is a digital platform that connects mosque communities with halal businesses and services across Malaysia.",
     tags: ["Local community", "Open Source", "SMEs"],
     image: emasjidGif,
     link: "https://e-masjid.my",
