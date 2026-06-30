@@ -4,6 +4,7 @@ import aiIntegrationGif from './assets/ai-integration.gif';
 import emasjidGif from './assets/emasjid.gif';
 import aiyoutubeGif from './assets/aiyoutube.gif';
 import opaxeuroGif from './assets/opaxeuro.gif';
+import dpersonaGif from './assets/dpersona.gif';
 
 export const PORTFOLIO_DATA = {
   name: "4w4n.com Studio",
@@ -36,6 +37,16 @@ export const PROJECTS: Project[] = [
   },
   {
     id: '3',
+    title: "DPersona",
+    description: "A digital persona management platform.",
+    tags: ["Digital Business Card", "NFC", "Apple Wallet", "Google Wallet", "QR Code"],
+    image: dpersonaGif,
+    link: "https://dpersona.app",
+    showLink: true,
+    featured: true,
+  },
+  {
+    id: '4',
     title: "OPAX EURO",
     description: "Feature client",
     tags: ["Ship Husbanding", "Military", "Maritime"],
@@ -45,7 +56,7 @@ export const PROJECTS: Project[] = [
     featured: true,
   },
   {
-    id: '4',
+    id: '5',
     title: "AI Integrations",
     description: "Integrating AI capabilities into existing applications to enhance user experience and functionality.",
     tags: ["AI", "Automation", "Productivity"],
@@ -55,7 +66,7 @@ export const PROJECTS: Project[] = [
     featured: false,
   },
   {
-    id: '5',
+    id: '6',
     title: "AI-Powered YouTube Downloader",
     description: "Start a new conversation to search and download videos",
     tags: ["AI", "Educational Use"],
