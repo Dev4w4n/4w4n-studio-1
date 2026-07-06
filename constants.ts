@@ -4,7 +4,7 @@ import aiIntegrationGif from './assets/ai-integration.gif';
 import emasjidGif from './assets/emasjid.gif';
 import aiyoutubeGif from './assets/aiyoutube.gif';
 import opaxeuroGif from './assets/opaxeuro.gif';
-import dpersonaGif from './assets/dpersona.gif';
+import dpersonaGif from './assets/dpersona.webp';
 
 export const PORTFOLIO_DATA = {
   name: "4w4n.com Studio",
@@ -17,11 +17,11 @@ export const PORTFOLIO_DATA = {
 export const PROJECTS: Project[] = [
   {
     id: '1',
-    title: "Open E Masjid",
-    description: "Open E Masjid is a digital platform that connects mosque communities with halal businesses and services across Malaysia.",
-    tags: ["Local community", "Open Source", "SMEs"],
-    image: emasjidGif,
-    link: "https://e-masjid.my",
+    title: "DPersona",
+    description: "A digital persona management platform.",
+    tags: ["Digital Business Card", "NFC", "Apple Wallet", "Google Wallet", "QR Code"],
+    image: dpersonaGif,
+    link: "https://dpersona.app",
     showLink: true,
     featured: true,
   },
@@ -37,11 +37,11 @@ export const PROJECTS: Project[] = [
   },
   {
     id: '3',
-    title: "DPersona",
-    description: "A digital persona management platform.",
-    tags: ["Digital Business Card", "NFC", "Apple Wallet", "Google Wallet", "QR Code"],
-    image: dpersonaGif,
-    link: "https://dpersona.app",
+    title: "Open E Masjid",
+    description: "Open E Masjid is a digital platform that connects mosque communities with halal businesses and services across Malaysia.",
+    tags: ["Local community", "Open Source", "SMEs"],
+    image: emasjidGif,
+    link: "https://e-masjid.my",
     showLink: true,
     featured: true,
   },
